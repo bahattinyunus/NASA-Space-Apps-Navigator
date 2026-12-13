@@ -157,33 +157,6 @@ C: Navigator, verileri doğrudan NASA'nın kurumsal API'lerinden çeker. Biz ver
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-
-<h3>NASA Space Apps Navigator — HAVACILIK &amp; UZAY</h3>
-
-<p>
-  <i>Gökyüzü ve uzay teknolojileri için tasarlanan ileri mühendislik projesi.</i>
-</p>
-
-<p>
-  <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING-0B1F3A?style=for-the-badge" alt="Arat Dynamics Engineering" />
-  </a>
-  <a href="https://github.com/bahattinyunus/NASA-Space-Apps-Navigator#readme">
-    <img src="https://img.shields.io/badge/PROJECT%20FOCUS-HAVACILIK%20%26%20UZAY-C8102E?style=for-the-badge" alt="PROJECT FOCUS: HAVACILIK & UZAY" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/OPEN_SOURCE-ARAT_DYNAMICS-1E293B?style=for-the-badge" alt="Open source by Arat Dynamics" />
-  </a>
-</p>
-
-<p>
-  <strong>Building What Comes Next</strong><br/>
-  <sub>Tasarım &amp; Mühendislik: <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a></sub>
-</p>
-
-<p>
-  <sub><a href="https://github.com/bahattinyunus/NASA-Space-Apps-Navigator#readme">↑ Başa Dön</a></sub>
-</p>
-
+<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · Tasarım &amp; Mühendislik · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
